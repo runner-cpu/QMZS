@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN" class="public-demo" data-theme="dark"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-eVW7ZApirW5Kpl/3QSxq+TwGqnB8O4vExOXDYJtttEs='; style-src 'unsafe-inline'; frame-src 'self'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="build" content="QMZS-PUBLIC-2.0-20270102"><link rel="icon" href="data:,"><title>演示自检 · 青牧智算 V2.0 公开演示</title><style>:root{--p-obs-950: #090d14;--p-obs-900: #0e131d;--p-obs-850: #131a27;--p-obs-800: #1a2333;--p-obs-700: #253147;--p-obs-600: #33435e;--p-emerald-600: #059669;--p-emerald-500: #10b981;--p-emerald-400: #34d399;--p-amber-600: #d97706;--p-amber-500: #f59e0b;--p-amber-400: #fbbf24;--p-rose-600: #dc2626;--p-rose-500: #ef4444;--p-rose-400: #f87171;--p-sky-500: #38bdf8;--p-sky-400: #7dd3fc;--p-ink-50: #f3f6fa;--p-ink-100: #dce3ee;--p-ink-200: #b3c0d4;--p-ink-300: #8798b2;--p-ink-400: #5f718d;--bg-canvas: var(--p-obs-950);--bg-sidebar: #0c111a;--bg-topbar: rgba(12, 17, 26, .88);--bg-shell: #0e1420;--bg-surface: var(--p-obs-850);--bg-surface-elevated: var(--p-obs-800);--bg-surface-hover: #1f2b3f;--bg-map-stage: radial-gradient(circle at 65% 42%, #152236 0%, #0d1420 66%, #090e17 100%);--border-hairline: rgba(255, 255, 255, .065);--border-subtle: rgba(255, 255, 255, .09);--border-default: rgba(255, 255, 255, .15);--border-strong: rgba(16, 185, 129, .5);--text-primary: var(--p-ink-50);--text-secondary: var(--p-ink-100);--text-muted: var(--p-ink-300);--text-faint: var(--p-ink-400);--text-inverse: #061310;--accent-primary: var(--p-emerald-500);--accent-primary-hover: var(--p-emerald-400);--accent-primary-soft: rgba(16, 185, 129, .12);--accent-gold: var(--p-amber-400);--accent-gold-soft: rgba(245, 158, 11, .13);--status-safe: var(--p-emerald-400);--status-safe-solid: var(--p-emerald-600);--status-safe-soft: rgba(16, 185, 129, .14);--status-warn: var(--p-amber-400);--status-warn-soft: rgba(245, 158, 11, .14);--status-danger: var(--p-rose-400);--status-danger-soft: rgba(239, 68, 68, .15);--status-info: var(--p-sky-400);--status-info-soft: rgba(56, 189, 248, .13);--shadow-card: 0 1px 2px rgba(0, 0, 0, .28), 0 8px 24px -16px rgba(0, 0, 0, .55);--shadow-elevated: 0 18px 42px -12px rgba(0, 0, 0, .72);--font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;--font-mono: "Cascadia Code", "JetBrains Mono", "Consolas", ui-monospace, SFMono-Regular, monospace;--font-tibetan: "Microsoft Himalaya", "Noto Sans Tibetan", "Qomolangma-Uchen Sarchen", "Kailasa", var(--font-sans);--radius-sm: 6px;--radius-md: 10px;--radius-lg: 12px;--radius-pill: 999px;--sidebar-w: 214px;--sidebar-collapsed-w: 62px;--topbar-h: 52px;--transition-fast: .14s cubic-bezier(.16, 1, .3, 1);--transition-base: .22s cubic-bezier(.16, 1, .3, 1);--z-sticky: 20;--z-sidebar: 30;--z-drawer: 45;--z-modal: 60;--z-toast: 80}html[data-theme=light]{color-scheme:light;--bg-canvas: #edf2f0;--bg-sidebar: #f8fbfa;--bg-topbar: rgba(255, 255, 255, .94);--bg-shell: #f2f6f4;--bg-surface: #ffffff;--bg-surface-elevated: #eef4f2;--bg-surface-hover: #e4edea;--bg-map-stage: radial-gradient(circle at 65% 42%, #edf3fa 0%, #e1ebf6 68%, #d4e1f0 100%);--border-hairline: rgba(15, 23, 42, .09);--border-subtle: rgba(15, 23, 42, .14);--border-default: rgba(15, 23, 42, .24);--border-strong: rgba(4, 120, 87, .58);--text-primary: #0b1324;--text-secondary: #1e293b;--text-muted: #3f5168;--text-faint: #586a82;--text-inverse: #ffffff;--accent-primary: #047857;--accent-primary-hover: #047857;--accent-primary-soft: rgba(5, 150, 105, .1);--accent-gold: #b45309;--accent-gold-soft: rgba(217, 119, 6, .11);--status-safe: #047857;--status-safe-solid: #059669;--status-safe-soft: rgba(5, 150, 105, .11);--status-warn: #b45309;--status-warn-soft: rgba(217, 119, 6, .12);--status-danger: #dc2626;--status-danger-soft: rgba(220, 38, 38, .1);--status-info: #0369a1;--status-info-soft: rgba(2, 132, 199, .1);--shadow-card: 0 1px 3px rgba(15, 23, 42, .06), 0 10px 24px -16px rgba(15, 23, 42, .16);--shadow-elevated: 0 16px 36px -10px rgba(15, 23, 42, .16)}html{font-size:14px;color-scheme:dark;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}html[data-density=compact]{font-size:13px}html[data-density=presentation]{font-size:15.5px}*,*:before,*:after{box-sizing:border-box}body{margin:0;font-family:var(--font-sans);background:var(--bg-canvas);color:var(--text-primary);line-height:1.5;min-height:100dvh}::selection{background:#10b98147;color:var(--text-primary)}:focus-visible{outline:2px solid var(--accent-primary);outline-offset:2px}input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:5px;border-radius:999px;background:var(--border-default);cursor:pointer}input[type=range]:focus-visible{outline-offset:6px}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;border-radius:50%;background:var(--accent-primary);border:2px solid var(--bg-surface);box-shadow:0 1px 4px #0006;cursor:pointer;transition:transform .12s ease}input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.18)}input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--accent-primary);border:2px solid var(--bg-surface);cursor:pointer}input[type=range]:disabled{opacity:.4;cursor:not-allowed}::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--border-default);border-radius:999px}::-webkit-scrollbar-thumb:hover{background:var(--text-faint)}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}main{width:min(720px,100%);margin:auto;padding:clamp(14px,4vw,38px)}a{color:var(--status-safe);text-decoration:none}h1{font-size:clamp(1.5rem,4vw,2rem);margin:24px 0 8px}header,nav,li,section>div{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header{border-bottom:1px solid var(--border-default);padding-bottom:18px;color:var(--text-muted)}section{padding:20px;background:var(--bg-surface);border-radius:12px;border:1px solid var(--border-default);margin:22px 0}section>div{font-size:1.2rem}p,details{color:var(--text-secondary);line-height:1.8}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.87rem}ul{list-style:none;padding:0;margin:20px 0 0}li{border-top:1px solid var(--border-default);padding:13px 0}button{border:0;border-radius:6px;cursor:pointer;padding:10px 16px;background:var(--status-safe);color:#061310;font:inherit;font-size:.95rem;font-weight:600}button:disabled{opacity:.55}.pass{color:var(--status-safe)}.fail{color:var(--status-danger)}</style></head><body class="public-site"><noscript>请允许本页脚本以切换预计算示例。</noscript><main><header><a href="./index.html">← 青牧智算 V2.0</a>公开演示 · 浏览器自检</header>
+      <h1>演示页面自检</h1><p>检查当前站点的公告时间切换、备货结果和双语界面。不连接业务服务，不检验私有计算引擎，也不上传检查结果。</p>
+      <section><div><strong id="count" aria-live="polite">正在验证…</strong><button id="run-checks">重新检查</button></div><ul id="results"></ul></section>
+      <nav><a href="./index.html#check">自助核验</a><a href="./index.html#gis">风控沙盘</a><a href="./mobile.html">双语牧民端</a></nav>
+      <p>页面展示历史试采、预报快照和预计算的假设情景，不代表实时预警、真实交易或已实现的效益。公开版不提供任意参数求解、询价录入、领券和拍照核销。藏文为演示译文。</p>
+      <details><summary>数据与图标署名</summary><pre>青牧智算 | 第三方组件、图标与数据说明
+====================================
+以下许可仅适用于列出的相应材料。列名不表示上游对本项目背书。
+
+天气数据：Weather data by Open-Meteo.com, CC BY 4.0.
+https://open-meteo.com/  https://creativecommons.org/licenses/by/4.0/
+来源：Historical Weather API 及 Forecast API。软件选取县域、裁切日期、换算单位，
+并计算风寒等衍生指标。历史再分析与预报不代表特定牧场实测。
+数据许可不同于 API 服务使用条件；免费接口限非商业用途。参见 https://open-meteo.com/en/terms
+
+界面 SVG：部分图标的路径与 Feather 一致（如 activity、map），尺寸与线宽有调整。
+同时列入 Lucide 相关许可，以涵盖可能的衍生图形；未引入图标运行库。
+https://github.com/feathericons/feather/tree/v4.29.2
+The MIT License (MIT)
+
+Copyright (c) 2013-2023 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+https://github.com/lucide-icons/lucide/tree/0.468.0
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot; AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+图表使用 Apache ECharts 在构建时渲染为静态 SVG。</pre></details></main><script>(()=>{const r=document.querySelector("#run-checks");async function m(){r.disabled=!0;const s=document.querySelector("#results");s.replaceChildren();let a=0;const u=[["采购决策台","./index.html",e=>e.querySelector("#pc-asof")?.textContent.includes("可见 4 份")?(e.querySelector('[data-asof="2026-12-19"]').click(),e.querySelector("#pc-asof").textContent.includes("已终止")):!1],["备货与余料","./index.html#cost",e=>e.querySelector("#pc-plan")?.textContent.includes("92.66%")],["藏汉双语牧民端","./mobile.html",e=>(e.querySelector("#m-lang-toggle").click(),e.documentElement.lang==="bo")]];for(const[e,i,d]of u){const c=document.createElement("li"),n=document.createElement("strong");c.textContent=e,c.append(n),s.append(c),n.textContent="检查中";const t=document.createElement("iframe");t.hidden=!0,t.title="演示自检";const o=await new Promise(l=>{const f=setTimeout(()=>l(!1),1e4);t.onload=()=>{clearTimeout(f);try{l(d(t.contentDocument))}catch{l(!1)}},t.src=i,document.body.append(t)});t.remove(),n.textContent=o?"通过":"未通过",n.className=o?"pass":"fail",o&&a++}document.querySelector("#count").textContent=`${a} / ${u.length} 项通过`,r.disabled=!1}r.onclick=m;m();})();</script></body></html>
